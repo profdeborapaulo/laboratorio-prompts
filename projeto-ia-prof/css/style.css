@@ -1,0 +1,176 @@
+:root {
+      --bg-dark: #070d16;
+      --bg-card: #0e1826;
+      --cyan: #00e5ff;
+      --orange: #ff7a2f;
+      --text: #e6f1ff;
+      --muted: #9fb3c8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: radial-gradient(circle at 80% 15%, rgba(0, 229, 255, 0.14), transparent 40%),
+                  radial-gradient(circle at 15% 80%, rgba(255, 122, 47, 0.12), transparent 40%),
+                  var(--bg-dark);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      background: rgba(14, 24, 38, 0.88);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      border-radius: 20px;
+      padding: 40px 32px;
+      box-shadow: 0 0 35px rgba(0, 229, 255, 0.12);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--orange);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      box-shadow: 0 0 12px rgba(255, 122, 47, 0.4);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      line-height: 1.15;
+      color: var(--cyan);
+      text-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--orange);
+      margin-bottom: 22px;
+    }
+
+    .hook {
+      background: rgba(0, 229, 255, 0.06);
+      border-left: 4px solid var(--cyan);
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 28px;
+      font-size: 0.98rem;
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.2rem;
+      color: #fff;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title span {
+      color: var(--cyan);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: rgba(7, 13, 22, 0.75);
+      border: 1px solid rgba(0, 229, 255, 0.22);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .card.orange {
+      border-color: rgba(255, 122, 47, 0.35);
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      color: var(--cyan);
+      margin-bottom: 10px;
+    }
+
+    .card.orange h3 {
+      color: var(--orange);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .deliverables {
+      background: linear-gradient(135deg, rgba(0, 229, 255, 0.08), rgba(255, 122, 47, 0.08));
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-top: 24px;
+    }
+
+    .quote {
+      text-align: center;
+      font-style: italic;
+      font-weight: 600;
+      color: #fff;
+      margin: 28px 0;
+      padding: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-info {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      background: #060b12;
+      border: 1px solid rgba(0, 229, 255, 0.4);
+      border-radius: 14px;
+      padding: 20px 24px;
+    }
+
+    .event-details p {
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--orange), #ff984f);
+      color: #070d16;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      box-shadow: 0 0 18px rgba(255, 122, 47, 0.45);
+    }
+   
+    @media print {
+      body { background: #070d16; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
